@@ -128,7 +128,12 @@ Outside of programming, I enjoy discovering new games, exploring different genre
   </a>
 </p>
 
-🌐 **Portfolio:** https://damvi-pau-ruiz.github.io/pau-ruiz-porfolio/
+🌐 <strong>Portfolio:</strong>
+<a href="https://damvi-pau-ruiz.github.io/pau-ruiz-porfolio/"
+   target="_blank"
+   rel="noopener noreferrer">
+   https://damvi-pau-ruiz.github.io/pau-ruiz-porfolio/
+</a>
 
 ---
 
